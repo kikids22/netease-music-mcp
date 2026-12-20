@@ -1,8 +1,0 @@
-[phases.setup]
-nixPkgs = ["nodejs_22"]
-
-[phases.install]
-cmds = ["cd together/nim && npm install"]
-
-[start]
-cmd = "python3 server.py"
