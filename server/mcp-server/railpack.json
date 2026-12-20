@@ -1,11 +1,10 @@
 {
-  "$schema": "https://schema.railpack.com",
   "packages": {
     "node": "22"
   },
   "steps": {
     "install": {
-      "commands": ["cd together/nim && npm install"]
+      "commands": ["pwd && ls -la && find . -maxdepth 4 -name nim"]
     }
   }
 }
