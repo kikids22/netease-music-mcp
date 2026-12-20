@@ -1,0 +1,13 @@
+{
+  "packages": {
+    "node": "22"
+  },
+  "steps": {
+    "install": {
+      "commands": ["cd together/nim && npm install"]
+    }
+  },
+  "deploy": {
+    "startCommand": "python3 server.py"
+  }
+}
