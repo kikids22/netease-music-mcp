@@ -1,0 +1,10 @@
+providers = ["python"]
+
+[phases.setup]
+aptPkgs = ["nodejs", "npm"]
+
+[phases.install]
+cmds = ["cd together/nim && npm install"]
+
+[start]
+cmd = "python3 server.py"
